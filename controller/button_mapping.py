@@ -10,8 +10,8 @@ BUTTON_MAPPING = {
     "RT": 7,
     "BACK": 8,
     "START": 9,
-    "L3": 11,
-    "R3": 12,
+    "L3": 10,
+    "R3": 11,
 }
 
 AXIS_MAPPING = {
