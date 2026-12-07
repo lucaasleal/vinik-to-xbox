@@ -21,7 +21,7 @@ Ao finalizar, reinicie o computador caso seja solicitado.
 Clone o repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/vinik-xbox.git
+git clone https://github.com/lucaasleal/vinik-to-xbox.git
 cd vinik-to-xbox
 ```
 
