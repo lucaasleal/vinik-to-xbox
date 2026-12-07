@@ -13,11 +13,16 @@ A aplicação lê os botões e eixos do controle físico e envia os comandos par
 
 ## Instalação
 
+Acesse a página de releases do [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases).
+Baixe o instalador mais recente (ViGEmBus_Setup.exe).
+Execute o instalador e siga as instruções.
+Ao finalizar, reinicie o computador caso seja solicitado.
+
 Clone o repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/vinik-xbox.git
-cd vinik-xbox
+git clone https://github.com/lucaasleal/vinik-to-xbox.git
+cd vinik-to-xbox
 ```
 
 Crie e ative um ambiente virtual:
