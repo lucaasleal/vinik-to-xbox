@@ -13,6 +13,11 @@ A aplicação lê os botões e eixos do controle físico e envia os comandos par
 
 ## Instalação
 
+Acesse a página de releases do [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases).
+Baixe o instalador mais recente (ViGEmBus_Setup.exe).
+Execute o instalador e siga as instruções.
+Ao finalizar, reinicie o computador caso seja solicitado.
+
 Clone o repositório:
 
 ```bash
