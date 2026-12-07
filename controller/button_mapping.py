@@ -1,15 +1,17 @@
 
 BUTTON_MAPPING = {
-    "Y": 0,       # Triangulo
-    "B": 1,       # Circulo
-    "A": 2,       # Cruz
-    "X": 3,       # Quadrado
-    "LB": 4,      # L1
-    "RB": 5,      # R1
-    "LT": 6,      # L2
-    "RT": 7,      # R2
-    "BACK": 8,    # Select
-    "START": 9,   # Start
+    "Y": 0,
+    "B": 1,
+    "A": 2,
+    "X": 3,
+    "LB": 4,
+    "RB": 5,
+    "LT": 6,
+    "RT": 7,
+    "BACK": 8,
+    "START": 9,
+    "L3": 11,
+    "R3": 12,
 }
 
 AXIS_MAPPING = {
