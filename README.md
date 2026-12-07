@@ -17,7 +17,7 @@ Clone o repositório:
 
 ```bash
 git clone https://github.com/SEU-USUARIO/vinik-xbox.git
-cd vinik-xbox
+cd vinik-to-xbox
 ```
 
 Crie e ative um ambiente virtual:
